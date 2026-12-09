@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Um convite especial 🌸</title>
+<title>Para Larissa ❤️</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg1:#ffe3ee;--bg2:#ffc2d9;--card:#fff;--ink:#8a1c4a;--soft:#c2467d;--btn1:#ff6fa5;--btn2:#e83e8c;--ring:#ff9ec4}
@@ -49,7 +49,7 @@ input{width:100%;font:inherit;padding:12px 16px;margin:6px 0;border-radius:999px
     <div style="font-size:1.8rem">🌸 💗 🌸</div>
     <label class="photo" id="photo" for="file"><span>📷 Toque aqui para colocar a foto dela</span></label>
     <input type="file" id="file" accept="image/*" hidden>
-    <h1>Para você, Sasá 💕</h1>
+    <h1>Para você, Larissa💕</h1>
     <p class="phrase">“Se Deus fez uma menina mais linda, guardou só pra ele.”</p>
     <button id="go"> Ir à surpresa  💗</button>
     <div class="hint">🌷 Bem-vinda! Feito com amor pra você. 🌷</div>
@@ -114,7 +114,7 @@ $("go").onclick=function(){show(2);render()};
 $("file").onchange=function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var p=$("photo");p.style.backgroundImage="url("+r.result+")";p.classList.add("has")};r.readAsDataURL(f)};
 
 function link(){
- var t="Oi! Aceitei o seu convite 💖 Quando vamos sair?";
+ var t="Oi! meu amo, obrigado pela surpresa! ❤️🫶🏻";
  return "https://wa.me/"+ZAP+"?text="+encodeURIComponent(t);
 }
 
@@ -123,7 +123,7 @@ function render(){
  $("pg").style.width=(i/Q.length*100)+"%";
  $("cnt").textContent=(i+1)+" de "+Q.length+" 🌸";
  if(q.final){
-  b.innerHTML='<div class="q">Quer sair comigo, quando der? 🥰</div><div class="small">Prometo que vai ser especial 💗</div><div class="row" id="row"><button id="yes">Sim! 💖</button><button class="no" id="no">Não 🙈</button></div>';
+  b.innerHTML='<div class="q"> Você me ama? 🥰</div><div class="small">Você é a princesa mais linda do mundo! 💗</div><div class="row" id="row"><button id="yes">Sim! 💖</button><button class="no" id="no">Não 🙈</button></div>';
   $("yes").onclick=function(){ans=[["Quer sair comigo?","Sim! 💖"]];done()};
   var n=$("no"),run=function(e){e.preventDefault();var r=$("row").getBoundingClientRect();n.style.position="absolute";n.style.left=Math.random()*(r.width-90)+"px";n.style.top=Math.random()*(r.height-48)+"px"};
   n.onmouseover=run;n.ontouchstart=run;n.onclick=run;
@@ -138,7 +138,7 @@ function done(){
  $("pg").style.width="100%";$("cnt").textContent="Tudo certo! 🌸";
  save();
  var note=cfg.apiKey?'<div class="small" style="margin-bottom:12px">💗</div>':'';
- $("box").innerHTML='<div style="font-size:3rem">💖🌹💖</div><div class="q">Ebaaaaa! Ela disse sim! 🎉</div><div class="small" style="margin-top:8px">Você fez o meu dia! 💗</div>'+note+'<a class="btn" href="'+link()+'" target="_blank" rel="noopener">Responder no WhatsApp 💌</a>';
+ $("box").innerHTML='<div style="font-size:3rem">💖🌹💖</div><div class="q">Ebaaaaa! Ela disse sim! 🎉</div><div class="small" style="margin-top:8px">Eu também tem amo, meu amor! 💗</div>'+note+'<a class="btn" href="'+link()+'" target="_blank" rel="noopener">Responder no WhatsApp 💌</a>';
  for(var k=0;k<30;k++)setTimeout(function(){fly(true)},k*60);
 }
 
